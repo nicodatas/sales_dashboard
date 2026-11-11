@@ -1,33 +1,35 @@
 # sales_dashboard
  Sales Analytics Dashboard
 
+Power BI sales dashboard built on a sample dataset covering six countries and 2025. It summarizes sales, profit, discounts, orders, geography, payment methods and trends.
+
 Interactive sales dashboard featuring:
-- Real-time KPI tracking (Total Sales, Profit, Discounts, Orders)
+- KPI tracking (Total Sales, Profit, Discounts, Orders)
 - Geographic sales distribution with interactive map
 - Monthly and daily sales trends analysis
 - Payment method breakdown
 - Category-based sales comparison
 - Multi-dimensional filtering (Country, Store Location, Category, Payment Method, Date Range)
 
-Perfect for business intelligence and sales performance monitoring.
+This is a portfolio analysis of sample data, not live business or client revenue.
 
-📊 Sales Performance Dashboard - Global Analytics Project
-🎯 Project Overview
+## Sales Performance Dashboard
+
+## Project Overview
 This project presents a comprehensive sales analysis dashboard built with Power BI, designed to provide actionable insights into global sales performance across multiple dimensions. The dashboard enables data-driven decision-making through interactive visualizations and advanced analytics.
 
 [View Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDk4NGIyZjctNTYzOC00ZjUzLThiODItNzM2ZDgwNjViMGRjIiwidCI6ImZmNTk4ODcwLWQ3MjEtNDkyOS1hZTBiLTliYWZiYzA0ZGYyZCIsImMiOjR9)
-📸 Dashboard Preview
+## Dashboard Preview
 ![Sales Dashboard](assets/dashboard-screenshot.png)
 
-🔧 Technologies & Tools Used
+## Technologies & Tools Used
 
 Power BI - Interactive dashboard and data visualization
 Excel & Power Query - Initial data cleaning and transformation
-SQL - Data structuring with CTEs and subqueries
 Power Pivot & DAX - Calculated columns and custom measures
 Data Modeling - Relational data model design
 
-📊 Key Metrics & KPIs
+## Key Metrics & KPIs
 
 Total Sales: $4.14M
 Total Profit: $959.35K
@@ -35,7 +37,7 @@ Total Discounts: $76.69K
 Total Orders: 3K
 Average Order Value: $1.38K
 
-🔍 Key Features
+## Key Features
 1. Multi-Dimensional Filtering
 
 Country selection
@@ -68,7 +70,6 @@ Home & Kitchen: $1.13M (highest performer)
 Clothing: $0.71M
 Electronics: $0.68M
 Sports, Beauty, Toys: $0.68M, $0.67M, $0.67M respectively
-Grain category analysis available
 
 6. Profitability Analysis
 
@@ -76,7 +77,7 @@ Discount vs Profit correlation scatter plot
 Store location profitability comparison
 Regional performance analysis (Vancouver, Delhi, Chicago, Port Harcourt, Abuja, Los Angeles, Manchester)
 
-📈 Key Insights & Findings
+## Key Insights & Findings
 
 Sales Performance
 
@@ -102,7 +103,6 @@ Category Insights
 
 Home & Kitchen dominates with 27% market share
 Balanced performance across other categories suggests diversified product portfolio
-Grain category shows minimal contribution (0.00M)
 
 
 Daily Patterns
@@ -113,7 +113,7 @@ Strategic inventory planning needed for weekend demand
 
 
 
-💡 Business Recommendations
+## Business Recommendations
 
 Inventory Management
 
@@ -145,26 +145,23 @@ Implement targeted discounting during slow periods
 
 Product Portfolio
 
-Evaluate Grain category performance - consider discontinuation or revitalization
 Expand Home & Kitchen offerings given strong performance
 Balance inventory investment across top-performing categories
 
 
 
-🛠️ Data Processing Workflow
+## Data Processing Workflow
 
-Data Cleaning (Excel & Power Query)
+Data Preparation (Excel & Power Query)
 
-Removed duplicate records
-Handled missing values and inconsistencies
-Standardized data formats and structures
+Reviewed source data quality
+Standardized data formats and prepared fields for analysis
 
 
-Data Transformation (SQL)
+Data Transformation (Power Query)
 
-Structured raw data using CTEs (Common Table Expressions)
-Aggregated metrics with subqueries
-Optimized data model for efficient querying
+Cleaned and reshaped the source data with Power Query
+Standardized fields and prepared tables for the Power BI model
 
 
 Data Modeling (Power Pivot & DAX)
