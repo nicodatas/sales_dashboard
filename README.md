@@ -2,7 +2,7 @@
 
 Interactive Power BI analysis of a sample sales dataset covering six countries and 2025. The report explores sales, profit, discounts, payment methods, product categories, locations, and time patterns.
 
-[View interactive dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDk4NGIyZjctNTYzNGIyZjctNTYzOC00ZjUzLThiODItNzM2ZDgwNjViMGRjIiwidCI6ImZmNTk4ODcwLWQ3MjEtNDkyOS1hZTBiLTliYWZiYzA0ZGYyZCIsImMiOjR9)
+[View interactive dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDk4NGIyZjctNTYzOC00ZjUzLThiODItNzM2ZDgwNjViMGRjIiwidCI6ImZmNTk4ODcwLWQ3MjEtNDkyOS1hZTBiLTliYWZiYzA0ZGYyZCIsImMiOjR9)
 
 ## Data and scope
 
