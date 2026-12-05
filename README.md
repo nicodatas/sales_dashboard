@@ -1,177 +1,54 @@
-# sales_dashboard
- Sales Analytics Dashboard
+# Sales Analytics Dashboard
 
-Power BI sales dashboard built on a sample dataset covering six countries and 2025. It summarizes sales, profit, discounts, orders, geography, payment methods and trends.
+Interactive Power BI analysis of a sample sales dataset covering six countries and 2025. The report explores sales, profit, discounts, payment methods, product categories, locations, and time patterns.
 
-Interactive sales dashboard featuring:
-- KPI tracking (Total Sales, Profit, Discounts, Orders)
-- Geographic sales distribution with interactive map
-- Monthly and daily sales trends analysis
-- Payment method breakdown
-- Category-based sales comparison
-- Multi-dimensional filtering (Country, Store Location, Category, Payment Method, Date Range)
+[View interactive dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDk4NGIyZjctNTYzNGIyZjctNTYzOC00ZjUzLThiODItNzM2ZDgwNjViMGRjIiwidCI6ImZmNTk4ODcwLWQ3MjEtNDkyOS1hZTBiLTliYWZiYzA0ZGYyZCIsImMiOjR9)
 
-This is a portfolio analysis of sample data, not live business or client revenue.
+## Data and scope
 
-## Sales Performance Dashboard
+The repository contains six country CSV files and 3,002 transaction records in total. This is a sample dataset, not live client or company data. The source files include two anomalous records with `Product_Name = "Again"` and `Category = "Again"`; treat category-level conclusions cautiously until those rows are investigated or excluded consistently in the report.
 
-## Project Overview
-This project presents a comprehensive sales analysis dashboard built with Power BI, designed to provide actionable insights into global sales performance across multiple dimensions. The dashboard enables data-driven decision-making through interactive visualizations and advanced analytics.
+## Key metrics
 
-[View Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDk4NGIyZjctNTYzOC00ZjUzLThiODItNzM2ZDgwNjViMGRjIiwidCI6ImZmNTk4ODcwLWQ3MjEtNDkyOS1hZTBiLTliYWZiYzA0ZGYyZCIsImMiOjR9)
-## Dashboard Preview
+Metrics below are calculated from the CSVs using:
+- Gross line amount = `Price_per_Unit * Quantity_Purchased`
+- Net sales = gross line amount minus `Discount_Applied`
+- Profit = net sales minus `Cost_Price * Quantity_Purchased`
+
+| Metric | Recalculated value |
+|---|---:|
+| Transactions | 3,002 |
+| Net sales | $4,135,495.65 |
+| Profit | $958,665.51 |
+| Discounts | $76,692.13 |
+| Average order value | $1,377.58 |
+
+These figures are calculated from the repository CSVs. Confirm the Power BI measures use the same definitions before treating the report and README as reconciled.
+
+## Dashboard preview
+
 ![Sales Dashboard](assets/dashboard-screenshot.png)
 
-## Technologies & Tools Used
+## Tools and workflow
 
-Power BI - Interactive dashboard and data visualization
-Excel & Power Query - Initial data cleaning and transformation
-Power Pivot & DAX - Calculated columns and custom measures
-Data Modeling - Relational data model design
+- Excel / Power Query: data preparation and transformation
+- Power BI: report visuals, filters, and KPI presentation
+- DAX / data modeling: measures and relationships (see the PBIX file)
 
-## Key Metrics & KPIs
+## Questions explored
 
-Total Sales: $4.14M
-Total Profit: $959.35K
-Total Discounts: $76.69K
-Total Orders: 3K
-Average Order Value: $1.38K
+- How do net sales and profit vary by country, category, payment method, and time?
+- Which locations and categories contribute most to recorded profit?
+- How do sales and discounts vary over the year and across weekdays?
+- Which metrics are descriptive and which require additional evidence before making a business recommendation?
 
-## Key Features
-1. Multi-Dimensional Filtering
+## Findings
 
-Country selection
-Store location filtering
-Product category breakdown
-Payment method analysis
-Custom date range selector
+- Home & Kitchen has the highest net sales among the listed categories in the source files ($732.54K); the two anomalous "Again" rows should be checked before finalizing category comparisons.
+- Mobile Payment represents approximately 34.25% of net sales, followed by Credit Card (33.03%) and Cash (32.72%).
+- December has the highest monthly net sales in the source data ($523.78K), followed by January ($441.49K) and July ($433.70K).
+- Sunday has the highest net sales by weekday in this sample. This is descriptive and does not establish a cause or guarantee future demand.
 
-2. Geographic Analysis
+## Limitations
 
-Interactive global map visualization
-Sales distribution across continents (North America, Europe, Asia, Australia, Africa, South America)
-Store location markers for granular insights
-
-3. Temporal Analysis
-
-Monthly Sales Trends: Track performance fluctuations throughout the year
-Daily Sales Patterns: Identify peak sales days (Sunday showing highest performance at 185K)
-Seasonal trend identification
-
-4. Payment Method Insights
-
-Credit Card: 33.06% ($1.37M)
-Cash: 32.75% ($1.35M)
-Mobile Payment: 34.24% ($1.42M)
-
-5. Category Performance
-
-Home & Kitchen: $1.13M (highest performer)
-Clothing: $0.71M
-Electronics: $0.68M
-Sports, Beauty, Toys: $0.68M, $0.67M, $0.67M respectively
-
-6. Profitability Analysis
-
-Discount vs Profit correlation scatter plot
-Store location profitability comparison
-Regional performance analysis (Vancouver, Delhi, Chicago, Port Harcourt, Abuja, Los Angeles, Manchester)
-
-## Key Insights & Findings
-
-Sales Performance
-
-Peak sales months: January ($0.44M), July ($0.43M), and March ($0.41M)
-Lowest performance: June ($0.24M) and September ($0.26M)
-Strong recovery trend observed in Q4
-
-
-Geographic Trends
-
-North American markets show consistent performance
-Emerging opportunities in Asian and African markets
-European markets demonstrate stable growth
-
-
-Payment Preferences
-
-Nearly equal distribution across payment methods indicates diverse customer preferences
-Mobile payments slightly leading (34.24%), suggesting digital adoption trend
-
-
-Category Insights
-
-Home & Kitchen dominates with 27% market share
-Balanced performance across other categories suggests diversified product portfolio
-
-
-Daily Patterns
-
-Weekend sales (especially Sunday) significantly outperform weekdays
-Mid-week dip observed (Tuesday: 71K)
-Strategic inventory planning needed for weekend demand
-
-
-
-## Business Recommendations
-
-Inventory Management
-
-Increase stock levels for Home & Kitchen products
-Prepare additional inventory for weekends, especially Sundays
-Focus on high-performing months (January, March, July)
-
-
-Marketing Strategy
-
-Launch promotional campaigns in low-performing months (June, September)
-Leverage mobile payment trends with digital marketing
-Target weekend shoppers with special offers
-
-
-Regional Expansion
-
-Strengthen presence in high-profit regions (Vancouver, Port Harcourt)
-Investigate underperforming locations for improvement opportunities
-Consider expansion in emerging markets
-
-
-Discount Optimization
-
-Analyze discount vs profit correlation to optimize pricing strategy
-Review discount policies in regions with lower profitability
-Implement targeted discounting during slow periods
-
-
-Product Portfolio
-
-Expand Home & Kitchen offerings given strong performance
-Balance inventory investment across top-performing categories
-
-
-
-## Data Processing Workflow
-
-Data Preparation (Excel & Power Query)
-
-Reviewed source data quality
-Standardized data formats and prepared fields for analysis
-
-
-Data Transformation (Power Query)
-
-Cleaned and reshaped the source data with Power Query
-Standardized fields and prepared tables for the Power BI model
-
-
-Data Modeling (Power Pivot & DAX)
-
-Created calculated columns for derived metrics
-Developed custom measures:
-
-Total Profit = SUM(Sales) - SUM(Costs)
-Average Order Value = DIVIDE([Total Sales], [Total Orders])
-Discount Rate = DIVIDE([Total Discounts], [Total Sales])
-
-
-Established relationships between dimension and fact tables
+The dataset is a sample and contains data-quality anomalies. Geographic or seasonal patterns should not be presented as evidence of market growth, future demand, or expansion opportunity without additional context. Validate all dashboard calculations against the definitions above.
