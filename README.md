@@ -15,6 +15,8 @@ Metrics below are calculated from the CSVs using:
 - Net sales = gross line amount minus `Discount_Applied`
 - Profit = net sales minus `Cost_Price * Quantity_Purchased`
 
+Gross line amount and net sales are different: the discount is subtracted when calculating net sales. Therefore, comparing `Total Amount` (used as net sales in the report) directly with price multiplied by quantity, without subtracting the discount, will not reconcile.
+
 | Metric | Recalculated value |
 |---|---:|
 | Transactions | 3,002 |
@@ -47,7 +49,7 @@ These figures are calculated from the repository CSVs. Confirm the Power BI meas
 - Home & Kitchen has the highest net sales among the listed categories in the source files ($732.54K); the two anomalous "Again" rows should be checked before finalizing category comparisons.
 - Mobile Payment represents approximately 34.25% of net sales, followed by Credit Card (33.03%) and Cash (32.72%).
 - December has the highest monthly net sales in the source data ($523.78K), followed by January ($441.49K) and July ($433.70K).
-- Sunday has the highest net sales by weekday in this sample. This is descriptive and does not establish a cause or guarantee future demand.
+- Sunday has the highest net sales ($773.73K) and profit ($184.82K) by weekday in this sample. These are descriptive results and do not establish a cause or guarantee future demand.
 
 ## Limitations
 
