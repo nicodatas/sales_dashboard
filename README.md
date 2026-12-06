@@ -1,31 +1,39 @@
 # Sales Analytics Dashboard
 
-Interactive Power BI analysis of a sample sales dataset covering six countries and 2025. The report explores sales, profit, discounts, payment methods, product categories, locations, and time patterns.
+Interactive Power BI dashboard analyzing a sample retail sales dataset across six countries during 2025. The report explores sales, profit, discounts, payment methods, product categories, store locations, and time patterns.
 
-[View interactive dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDk4NGIyZjctNTYzOC00ZjUzLThiODItNzM2ZDgwNjViMGRjIiwidCI6ImZmNTk4ODcwLWQ3MjEtNDkyOS1hZTBiLTliYWZiYzA0ZGYyZCIsImMiOjR9)
+[View the interactive Power BI dashboard](https://app.powerbi.com/links/sTDh1hr50t?ctid=ff598870-d721-4929-ae0b-9bafbc04df2d&pbi_source=linkShare)
+
+## Dashboard overview
+
+The report includes five KPI measures and interactive filters for country, store location, category, payment method, and date. Its visuals cover:
+
+- Sales by store location
+- Monthly sales trends
+- Discounts given versus profit
+- Sales distribution by payment method
+- Profit by day of week
+- Total sales by category
+
+## Key performance indicators
+
+The following figures reflect the values observed in the current Power BI report with report filters cleared. Values are shown at dashboard-level precision.
+
+| KPI | Dashboard value |
+|---|---:|
+| Total Sales | **$4.137M** |
+| Total Profit | **$959.35K** |
+| Total Discount Given | **$76.69K** |
+| Total Orders | **3,002** |
+| Average Order Value | **$1.38K** |
+
+The dashboard uses the measures defined in the Power BI model. The displayed KPI values are presented at rounded precision; this README does not claim an independent row-level reconciliation against the original CSV files.
 
 ## Data and scope
 
-The repository contains six country CSV files and 3,002 transaction records in total. This is a sample dataset, not live client or company data. The source files include two anomalous records with `Product_Name = "Again"` and `Category = "Again"`; treat category-level conclusions cautiously until those rows are investigated or excluded consistently in the report.
+The repository contains six country CSV files with 3,002 transaction records in total. This is a sample dataset, not live client or company data.
 
-## Key metrics
-
-Metrics below are calculated from the CSVs using:
-- Gross line amount = `Price_per_Unit * Quantity_Purchased`
-- Net sales = gross line amount minus `Discount_Applied`
-- Profit = net sales minus `Cost_Price * Quantity_Purchased`
-
-Gross line amount and net sales are different: the discount is subtracted when calculating net sales. Therefore, comparing `Total Amount` (used as net sales in the report) directly with price multiplied by quantity, without subtracting the discount, will not reconcile.
-
-| Metric | Recalculated value |
-|---|---:|
-| Transactions | 3,002 |
-| Net sales | $4,135,495.65 |
-| Profit | $958,665.51 |
-| Discounts | $76,692.13 |
-| Average order value | $1,377.58 |
-
-These figures are calculated from the repository CSVs. Confirm the Power BI measures use the same definitions before treating the report and README as reconciled.
+The source files contain anomalous records, including rows with `Product_Name = "Again"` and `Category = "Again"`. These values should be investigated before drawing definitive conclusions from category-level comparisons.
 
 ## Dashboard preview
 
@@ -33,24 +41,19 @@ These figures are calculated from the repository CSVs. Confirm the Power BI meas
 
 ## Tools and workflow
 
-- Excel / Power Query: data preparation and transformation
-- Power BI: report visuals, filters, and KPI presentation
-- DAX / data modeling: measures and relationships (see the PBIX file)
+- **Excel / Power Query:** data inspection and preparation
+- **Power BI:** interactive report, visualizations, and filters
+- **DAX:** KPI measures and calculations
+- **GitHub:** project documentation and version control
 
 ## Questions explored
 
-- How do net sales and profit vary by country, category, payment method, and time?
-- Which locations and categories contribute most to recorded profit?
+- How do sales and profit vary by country, category, payment method, and time?
+- Which store locations and product categories contribute to recorded sales and profit?
 - How do sales and discounts vary over the year and across weekdays?
-- Which metrics are descriptive and which require additional evidence before making a business recommendation?
-
-## Findings
-
-- Home & Kitchen has the highest net sales among the listed categories in the source files ($732.54K); the two anomalous "Again" rows should be checked before finalizing category comparisons.
-- Mobile Payment represents approximately 34.25% of net sales, followed by Credit Card (33.03%) and Cash (32.72%).
-- December has the highest monthly net sales in the source data ($523.78K), followed by January ($441.49K) and July ($433.70K).
-- Sunday has the highest net sales ($773.73K) and profit ($184.82K) by weekday in this sample. These are descriptive results and do not establish a cause or guarantee future demand.
+- How are sales distributed across payment methods?
+- What patterns can be observed in the relationship between discounts and profit?
 
 ## Limitations
 
-The dataset is a sample and contains data-quality anomalies. Geographic or seasonal patterns should not be presented as evidence of market growth, future demand, or expansion opportunity without additional context. Validate all dashboard calculations against the definitions above.
+The dataset is a sample and contains data-quality anomalies. The dashboard is descriptive: geographic, category, and seasonal patterns do not establish causation, market growth, or future demand. KPI values in this README are rounded to match the report's presentation and should not be interpreted as a substitute for a documented source-to-report reconciliation.
