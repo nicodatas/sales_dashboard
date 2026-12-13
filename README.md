@@ -4,7 +4,7 @@ An interactive Power BI report exploring a sample retail sales dataset across si
 
 **[Open the interactive Power BI dashboard](https://app.powerbi.com/links/sTDh1hr50t?ctid=ff598870-d721-4929-ae0b-9bafbc04df2d&pbi_source=linkShare)**
 
-**[View the PostgreSQL sales queries](assets/sales_dashboard_queries.pdf)**
+**[View the PostgreSQL sales queries](sql/sales_analysis.sql)** *(original exported notes also kept in [PDF](assets/sales_dashboard_queries.pdf))*
 
 ![Sales Dashboard](assets/dashboard-screenshot.png)
 
@@ -101,7 +101,7 @@ These caveats are important when interpreting category-level results and reconci
 - **Power BI:** interactive report design, visuals, slicers, and KPI presentation
 - **DAX:** aggregation and business metric measures
 - **Excel / Power Query:** data inspection and preparation
-- **PostgreSQL:** data preparation, data-quality checks, and sales/profit analysis; see the [query reference](assets/sales_dashboard_queries.pdf)
+- **PostgreSQL:** data preparation, data-quality checks, and sales/profit analysis; see [sql/sales_analysis.sql](sql/sales_analysis.sql) *(cleaned `.sql` version fixing a `+` vs `*` cost-formula typo that appeared in the original exported PDF notes)*
 - **GitHub:** project versioning and documentation
 
 ## Analytical questions explored
